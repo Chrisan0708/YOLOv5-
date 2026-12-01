@@ -1,5 +1,6 @@
-import cv2
 import os
+
+import cv2
 
 VIDEO_PATH = "./test.mp4"
 SAVE_DIR = "./images"
