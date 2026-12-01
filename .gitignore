@@ -250,3 +250,11 @@ com_crashlytics_export_strings.xml
 crashlytics.properties
 crashlytics-build.properties
 fabric.properties
+
+# Project deliverables: dataset, weights and demo are committed on purpose --------------------------------------------
+!datasets/**
+!best.pt
+!result.mp4
+!frame_*.png
+!docs/**
+*.cache
